@@ -1,1 +1,1 @@
-This is my first rizz template using simple html, and css.
+This is my first rizz template using simple html, and css.☺️
